@@ -58,6 +58,12 @@
     <Compile Include="P1.Designer.cs">
       <DependentUpon>P1.cs</DependentUpon>
     </Compile>
+    <Compile Include="P10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P10.Designer.cs">
+      <DependentUpon>P10.cs</DependentUpon>
+    </Compile>
     <Compile Include="P2.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -94,10 +100,25 @@
     <Compile Include="P7.Designer.cs">
       <DependentUpon>P7.cs</DependentUpon>
     </Compile>
+    <Compile Include="P8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P8.Designer.cs">
+      <DependentUpon>P8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="P9.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="P9.Designer.cs">
+      <DependentUpon>P9.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="P1.resx">
       <DependentUpon>P1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P10.resx">
+      <DependentUpon>P10.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="P2.resx">
       <DependentUpon>P2.cs</DependentUpon>
@@ -116,6 +137,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="P7.resx">
       <DependentUpon>P7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P8.resx">
+      <DependentUpon>P8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="P9.resx">
+      <DependentUpon>P9.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
